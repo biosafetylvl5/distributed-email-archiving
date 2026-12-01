@@ -2,7 +2,7 @@
 
 Adds newsletters to your email archive from their sign-up pages, and types your
 archive address (`you+tag@…`) into their forms. It talks to the ingest Worker's
-[subscription API](../README.md#subscription-api) with a token the archive's
+[subscription API](../README.md#the-subscription-api-lets-users-manage-their-own-subscriptions) with a token the archive's
 admin makes for you on the dashboard.
 
 - **Popup, on a sign-up page:** shows your subscription for this page (or
